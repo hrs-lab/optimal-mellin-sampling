@@ -1,0 +1,4 @@
+Python, NumPy, SciPy: 3.12.14 2.3.5 1.17.0
+Maximum changes on refinement (A, B, bandwidth): 0.0 1.0375866832390557e-12 1.1592671267379728e-12
+H(h)/ETA: 0.5009221474705162
+Transfer identities, first moments and query budgets checked.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and this repository."
+title: "Optimal Mellin sampling for inverse problems in growth–fragmentation equations: numerical reproduction package"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Rongsheng
+    affiliation: "School of Science, Jimei University, Xiamen 361021, China"
+repository-code: "https://github.com/hrs-lab/optimal-mellin-sampling"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-24"
+keywords:
+  - inverse problem
+  - growth-fragmentation equation
+  - Mellin sampling
+  - identifiability
+  - minimax recovery
